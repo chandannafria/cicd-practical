@@ -37,5 +37,8 @@ def test_employee_not_found():
     assert response.json() == {
         "error": "Employee not found"
     }
+    
+def test_demo_failure():
+    assert 10 + 20 == 50
 
 
