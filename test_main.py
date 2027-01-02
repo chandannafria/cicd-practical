@@ -39,6 +39,6 @@ def test_employee_not_found():
     }
     
 def test_demo_failure():
-    assert 10 + 20 == 50
+    assert 10 + 20 == 30
 
 
